@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Q_1 {
+public class P_1_Q_6 {
     public static void main(String[] args){
         String name, rollNo;
         double marks_1, marks_2, marks_3, total, percentage;
